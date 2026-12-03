@@ -1,0 +1,818 @@
+/* =====================================
+   1. STYLE GÉNÉRAL
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 38px;
+    font-family: Georgia, serif;
+    background-color: #ffffff;
+    color: #242424;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* =====================================
+   2. EN-TÊTE DU JOURNAL
+===================================== */
+
+header {
+    padding: 35px 0 30px;
+    text-align: center;
+    border-bottom: 1px solid #dedbd6;
+}
+
+.top-line {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #a52b35;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.header-kicker {
+    margin-top: 35px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #777;
+}
+
+header h1 {
+    margin: 15px 0;
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.1;
+    color: #222;
+}
+
+.header-subtitle {
+    font-size: 19px;
+    color: #666;
+}
+
+.header-category {
+    margin-top: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a52b35;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   3. MENU DE NAVIGATION
+===================================== */
+
+.menu-rubriques {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 17px 10px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dedbd6;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-rubriques a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.menu-rubriques a:hover {
+    color: #a52b35;
+}
+
+
+/* =====================================
+   4. PHOTO DE PATRICK BRUEL EN HAUT
+===================================== */
+
+.photo-haut-article {
+    width: 100%;
+    margin: 35px auto 55px;
+}
+
+.photo-haut-article figure {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: #f7f5f2;
+    border-bottom: 2px solid #a52b35;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    animation: apparition-photo 1s ease both;
+}
+
+.photo-haut-article img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.photo-haut-article figcaption {
+    padding: 14px 17px 16px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.photo-haut-article figcaption span,
+.photo-temoignages figcaption span {
+    display: block;
+    margin-top: 6px;
+    color: #777;
+    font-size: 11px;
+}
+
+
+/* =====================================
+   5. PHOTO NOUSTOUTES DANS TÉMOIGNAGES
+===================================== */
+
+.photo-temoignages {
+    width: 100%;
+    margin: 25px 0 35px;
+}
+
+.photo-temoignages figure {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: #f7f5f2;
+    border-bottom: 2px solid #a52b35;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    animation: apparition-photo 1s ease both;
+}
+
+.photo-temoignages img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.photo-temoignages figcaption {
+    padding: 14px 17px 16px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #444;
+}
+
+@keyframes apparition-photo {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   6. SECTIONS PRINCIPALES
+===================================== */
+
+section {
+    margin: 55px 0;
+    padding: 0 0 40px;
+    border-bottom: 1px solid #dedbd6;
+}
+
+section p {
+    max-width: 900px;
+    margin: 18px 0;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+section h2 {
+    margin: 15px 0 25px;
+    font-size: 32px;
+    line-height: 1.2;
+    color: #242424;
+}
+
+section h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+
+/* =====================================
+   7. TITRES DES SECTIONS
+===================================== */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.section-number {
+    color: #a52b35;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.section-label {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   8. CHRONOLOGIE
+===================================== */
+
+.timeline {
+    position: relative;
+    margin: 40px 0 20px;
+    padding-left: 35px;
+    border-left: 2px solid #a52b35;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+    padding: 20px 25px;
+    background-color: #f7f5f2;
+    border-radius: 3px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: -44px;
+    width: 16px;
+    height: 16px;
+    background-color: #a52b35;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.timeline-date {
+    margin-bottom: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color: #a52b35;
+}
+
+.timeline-content p {
+    margin-bottom: 0;
+}
+
+.note-chronologie {
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+}
+
+
+/* =====================================
+   9. PROBLÉMATIQUE ET EXPLICATIONS
+===================================== */
+
+.problematique {
+    margin: 35px 0;
+    padding: 22px 25px;
+    background-color: #f7f5f2;
+    border-left: 3px solid #a52b35;
+}
+
+.problematique h3 {
+    color: #a52b35;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.problematique p {
+    margin-bottom: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.encadre-explication {
+    margin: 30px 0;
+    padding: 25px;
+    background-color: #f7f5f2;
+    border-left: 3px solid #a52b35;
+}
+
+.encadre-explication h3 {
+    margin-top: 20px;
+    color: #a52b35;
+    font-size: 17px;
+}
+
+.encadre-explication h3:first-child {
+    margin-top: 0;
+}
+
+.encadre-explication p {
+    margin: 8px 0 20px;
+}
+
+
+/* =====================================
+   10. LISTE DES SOURCES
+===================================== */
+
+#sources ul {
+    padding-left: 25px;
+}
+
+#sources li {
+    margin: 16px 0;
+    line-height: 1.7;
+}
+
+#sources a {
+    color: #a52b35;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.note-sources {
+    margin-top: 30px;
+    padding: 18px;
+    background-color: #f7f5f2;
+    color: #666;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   11. PIED DE PAGE
+===================================== */
+
+footer {
+    margin-top: 60px;
+    padding: 30px 0;
+    border-top: 2px solid #a52b35;
+    text-align: center;
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.footer-signature {
+    margin-top: 20px;
+    color: #a52b35;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   12. ADAPTATION AUX ÉCRANS
+===================================== */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 0 18px;
+    }
+
+    .menu-rubriques {
+        gap: 12px;
+        font-size: 10px;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+
+    .timeline-item {
+        padding: 18px;
+    }
+
+    .timeline-item::before {
+        left: -34px;
+    }
+
+    .photo-haut-article img {
+        height: auto;
+        max-height: 360px;
+    }
+
+    .photo-temoignages img {
+        height: auto;
+        max-height: 340px;
+    }
+}
+
+
+/* =====================================
+   13. ACCESSIBILITÉ
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* =====================================
+   14. IMAGE D'ACCUEIL ET TRANSITION
+===================================== */
+
+.intro-scene {
+    position: relative;
+    height: calc(100vh + 700px);
+    margin: 0 0 0 calc(50% - 50vw);
+}
+
+.accueil-photo {
+    position: sticky;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    min-height: 550px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+    color: #ffffff;
+}
+
+.image-accueil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.voile-accueil {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+    z-index: 1;
+}
+
+
+/* TOUS LES TEXTES DE L'ACCUEIL EN BLANC */
+
+.accueil-texte {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+    color: #ffffff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    will-change: transform, opacity;
+}
+
+.accueil-texte p {
+    max-width: 100%;
+    width: 100%;
+    margin: 12px auto;
+    text-align: center;
+    color: #ffffff;
+    font-size: 17px;
+}
+
+.accueil-texte h1 {
+    width: 100%;
+    text-align: center;
+    font-size: clamp(38px, 7vw, 75px);
+    line-height: 1.1;
+    color: #ffffff;
+    margin: 20px 0;
+}
+
+.accueil-texte span {
+    display: inline-block;
+    text-align: center;
+    margin-top: 55px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+
+/* FONDU PROGRESSIF AU DÉFILEMENT */
+
+@supports (animation-timeline: scroll()) {
+
+    .accueil-photo {
+        animation: fondu-accueil linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0px 700px;
+    }
+
+    .accueil-texte {
+        animation: mouvement-texte linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0px 700px;
+    }
+
+    @keyframes fondu-accueil {
+        from {
+            opacity: 1;
+        }
+
+        to {
+            opacity: 0;
+        }
+    }
+
+    @keyframes mouvement-texte {
+        from {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        to {
+            opacity: 0;
+            transform: translateY(65px);
+        }
+    }
+}
+
+
+/* =====================================
+   15. PETITS ÉCRANS
+===================================== */
+
+@media (max-width: 600px) {
+
+    .accueil-photo {
+        min-height: 500px;
+    }
+
+    .accueil-texte {
+        padding: 20px;
+    }
+
+    .accueil-texte h1 {
+        font-size: 38px;
+    }
+}
+
+
+/* =====================================
+   16. FRISE CHRONOLOGIQUE
+===================================== */
+
+.intro-chronologie {
+    color: #666;
+    font-size: 16px;
+    margin: 15px 0 30px;
+    line-height: 1.7;
+}
+
+.grille-chronologie {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 30px 0;
+}
+
+.carte-chronologie {
+    background: #fff;
+    border: 1px solid #e8e2dc;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.carte-chronologie:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.carte-chronologie summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.carte-chronologie summary::-webkit-details-marker {
+    display: none;
+}
+
+.date-chronologie {
+    color: #a52b35;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.titre-chronologie {
+    color: #292929;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.35;
+}
+
+.indice-clic {
+    color: #a52b35;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.carte-chronologie[open] .indice-clic::after {
+    content: "";
+}
+
+/* Le texte reste caché tant que la carte est fermée */
+.carte-chronologie > p {
+    display: none;
+}
+
+/* Le texte apparaît quand la carte est ouverte */
+.carte-chronologie[open] > p {
+    display: block;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 20px 0 0;
+    padding-top: 17px;
+    border-top: 1px solid #eee8e2;
+    animation: apparition-detail 0.3s ease;
+}
+
+@keyframes apparition-detail {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* AFFICHAGE SUR TÉLÉPHONE */
+
+@media (max-width: 700px) {
+
+    .grille-chronologie {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .carte-chronologie {
+        padding: 19px;
+    }
+
+    .titre-chronologie {
+        font-size: 19px;
+    }
+}
+
+
+/* =====================================
+   17. PHOTO NOUSTOUTES
+===================================== */
+
+#temoignages .photo-temoignage {
+    display: block;
+    float: none;
+    width: 65%;
+    max-width: 550px;
+    margin: 35px auto 40px;
+    padding: 0;
+    overflow: hidden;
+    background-color: #f7f5f2;
+    border-bottom: 2px solid #a52b35;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    animation: apparition-photo 1s ease both;
+}
+
+#temoignages .photo-temoignage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 380px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#temoignages .photo-temoignage figcaption {
+    padding: 12px 17px 15px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #444;
+}
+
+#temoignages .photo-temoignage figcaption span {
+    display: block;
+    margin-top: 6px;
+    color: #777;
+    font-size: 11px;
+}
+
+@media (max-width: 700px) {
+    #temoignages .photo-temoignage {
+        width: 90%;
+        max-width: 450px;
+        margin: 25px auto 30px;
+    }
+
+    #temoignages .photo-temoignage img {
+        max-height: 340px;
+    }
+}
+
+/* =====================================
+   VIDÉO DU COLLECTIF NOUSTOUTES
+===================================== */
+
+.video-dossier {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 9 / 16;
+    margin: 35px auto;
+    overflow: hidden;
+    background-color: #f7f5f2;
+    border-bottom: 2px solid #a52b35;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.video-dossier iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
